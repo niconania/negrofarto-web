@@ -69,7 +69,8 @@
     ];
 
     document.body.insertAdjacentHTML('afterbegin', window.NFG_ICONOS
-      + '<div class="aviso" data-t="aviso"></div>'
+      // El aviso de «Vista previa» no sale en negrofarto.com (producción, 8 dic 2026): ahí la copia al correo ya funciona.
+      + (enProduccion ? '' : '<div class="aviso" data-t="aviso"></div>')
       + '<header class="cabecera"><div class="caja">'
       +   `<a class="logo" href="${inicio}" aria-label="NFG"><img src="${base}img/marcas/marca-negro.svg" alt="negrofarto group." width="113" height="34" /></a>`
       +   '<nav class="menu" id="menu">'
