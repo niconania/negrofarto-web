@@ -64,7 +64,7 @@
     const sobreBlanco = pagina === 'merch';
     const puertas = [
       { id: 'agencia', href: inicio, img: sobreBlanco ? 'img/marcas/nfg-blanco.svg' : 'img/marcas/nfg-negro.svg', clave: 'puerta.nfg', clase: 'nfg' },
-      { id: 'merch', href: base + 'merch/index.html', img: sobreBlanco ? 'img/marcas/lafarteda-lf-oscuro.svg' : 'img/marcas/lafarteda-lf.svg', clave: 'puerta.lf', clase: 'lf' },
+      { id: 'merch', href: base + 'lafarteda/index.html', img: sobreBlanco ? 'img/marcas/lafarteda-lf-oscuro.svg' : 'img/marcas/lafarteda-lf.svg', clave: 'puerta.lf', clase: 'lf' },
       { id: 'wuanda', href: base + 'wuandacrafts/index.html', img: 'img/marcas/wuandacrafts-w.svg', clave: 'puerta.wc', clase: 'wc' },
     ];
 
@@ -111,7 +111,7 @@
       +   `<li><a href="${ancla('cotizar')}" data-t="nav.cotizar"></a></li>`
       + '</ul></div>'
       + '<div><h4 data-t="pie.marcas"></h4><ul>'
-      +   `<li><a href="${base}merch/index.html">La Fartedá</a></li>`
+      +   `<li><a href="${base}lafarteda/index.html">La Fartedá</a></li>`
       +   `<li><a href="${base}wuandacrafts/index.html">WuandaCrafts</a></li>`
       +   `<li><a href="https://www.instagram.com/lafarteda/" target="_blank" rel="noopener">@lafarteda ${icono('i-externo')}</a></li>`
       +   `<li><a href="https://www.instagram.com/wuandacrafts/" target="_blank" rel="noopener">@wuandacrafts ${icono('i-externo')}</a></li>`

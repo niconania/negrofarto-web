@@ -567,7 +567,7 @@ dialog.modal--visor { max-width: min(1080px, calc(100% - 32px)); max-height: cal
 .visor-puntos i.activo { width: 18px; background: #fff; }
 .visor .modal-cuerpo { align-content: center; padding: 32px; }
 
-/* ── La Fartedá (/merch) ── */
+/* ── La Fartedá (/lafarteda) ── */
 .marca-lf { background: var(--lf-crema); }
 .lf-hero { padding: 56px 0 64px; overflow: hidden; background: var(--lf-oscuro); color: var(--lf-crema); }
 .lf-hero-grilla { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }

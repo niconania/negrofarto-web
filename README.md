@@ -9,7 +9,7 @@ Vista previa del sitio de Negrofarto Group (negrofarto.com), para que el cliente
 | `/` | Portada con los accesos |
 | `/temporal/` | Página "Próximamente" (fase 1) |
 | `/prototipo/` | Sitio completo: la agencia |
-| `/prototipo/merch/` | La Fartedá, tienda con carrito |
+| `/prototipo/lafarteda/` | La Fartedá, tienda con carrito |
 | `/prototipo/wuandacrafts/` | WuandaCrafts, pedidos uno a uno |
 
 Es una versión de prueba, no el sitio final:

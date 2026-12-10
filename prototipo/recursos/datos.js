@@ -175,7 +175,7 @@ window.NFG_DATOS = {
       { servicio: 'letreros', titulo: { en: 'Window vinyl with logo and hours', es: 'Vinil en la vidriera con logo y horario' }, porque: { en: 'Your door works as a sign around the clock.', es: 'Tu puerta trabaja como aviso las 24 horas.' } },
       { servicio: 'merch', titulo: { en: 'Aprons, cups or mugs with your logo', es: 'Delantales, vasos o tazas con tu logo' }, porque: { en: 'Every photo your customers take shows your brand.', es: 'Cada foto que toman tus clientes muestra tu marca.' } },
     ] },
-    { id: 'tienda', icono: 'i-bolsa-compra', logo: 'img/marcas/lafarteda-logo.svg', enlace: 'merch/', titulo: { en: 'Store or boutique', es: 'Tienda o boutique' }, kit: [
+    { id: 'tienda', icono: 'i-bolsa-compra', logo: 'img/marcas/lafarteda-logo.svg', enlace: 'lafarteda/', titulo: { en: 'Store or boutique', es: 'Tienda o boutique' }, kit: [
       { servicio: 'letreros', titulo: { en: 'Storefront sign', es: 'Aviso de fachada' }, porque: { en: 'The first thing people see from the street.', es: 'Lo primero que se ve desde la calle.' } },
       { servicio: 'impresos', titulo: { en: 'Labels, stickers and business cards', es: 'Etiquetas, stickers y tarjetas' }, porque: { en: 'Every bag that leaves carries your name.', es: 'Cada bolsa que sale lleva tu nombre.' } },
       { servicio: 'merch', titulo: { en: 'Branded tote bags', es: 'Tote bags con tu marca' }, porque: { en: 'Your customers walk your brand around town.', es: 'Tus clientes pasean tu marca por la ciudad.' } },
